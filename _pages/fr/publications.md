@@ -13,4 +13,4 @@ La liste complète de mes publications scientifiques (articles de revue, communi
 
 ## Interventions et médias
 
-Je participe régulièrement au débat public sur l’intelligence artificielle, les technologies du langage et leur impact sur la société : podcasts, vidéos et articles pour [The Conversation](https://theconversation.com/profiles/thierry-poibeau-1048337/articles). La liste complète figure sur la page [Médias](/fr/medias/).
+Je participe régulièrement au débat public sur l’intelligence artificielle, les technologies du langage et leur impact sur la société : podcasts, vidéos et articles pour [The Conversation](https://theconversation.com/profiles/thierry-poibeau-1048337/articles). Je tiens aussi un carnet de recherche, [Hors-texte](https://horstexte.hypotheses.org/). La liste complète figure sur la page [Médias & blog](/fr/medias/).

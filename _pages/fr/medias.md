@@ -1,11 +1,16 @@
 ---
 layout: archive
-title: "Médias"
+title: "Médias & blog"
 permalink: /fr/medias/
 lang: fr
 alt_url: /medias/
 author_profile: true
 ---
+
+**Blog : [Hors-texte](https://horstexte.hypotheses.org/)**  
+Mon carnet de recherche sur la plateforme Hypothèses, autour des développements récents du traitement automatique des langues et de l’IA, avec des billets en français et en anglais. Derniers billets :
+- [Écrire un roman avec l’IA, est-ce mal ?](https://horstexte.hypotheses.org/546) (novembre 2026)
+- [Comment ChatGPT est devenu bon en maths, et ce que cela change pour les chercheurs](https://horstexte.hypotheses.org/443) (septembre 2026)
 
 **En anglais** 
 <Ul>

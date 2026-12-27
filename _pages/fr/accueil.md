@@ -26,3 +26,7 @@ Je travaille surtout sur le français et l’anglais, mais aussi sur le russe (l
   <a href="/fr/livres/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Couverture de Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, en accès libre (2025)</span></a>
   <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Financé par l’Union européenne – Conseil européen de la recherche" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>Projet ERC Advanced Grant</span></a>
 </div>
+
+## Blog et médias
+
+J’écris sur les développements récents des technologies du langage et de l’IA sur mon blog **[Hors-texte](https://horstexte.hypotheses.org/)** (en français et en anglais), et je participe régulièrement au débat public : podcasts, vidéos, articles pour The Conversation. Dernier billet : [*Écrire un roman avec l’IA, est-ce mal ?*](https://horstexte.hypotheses.org/546) (novembre 2026). [Toutes les interventions →](/fr/medias/)
