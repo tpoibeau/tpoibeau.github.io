@@ -22,7 +22,7 @@ Je travaille surtout sur le français et l’anglais, mais aussi sur le russe (l
 ## À la une
 
 <div class="latest">
-  <a href="/fr/livres/#les-mots-sans-les-choses"><div class="cover-text"><b>Les Mots sans les choses</b><br><br>Éditions Rue d’Ulm</div><span class="cap"><b>Les Mots sans les choses</b>Édition française, avec une postface inédite (2026)</span></a>
+  <a href="/fr/livres/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Couverture de Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>Édition française, avec une postface inédite (2026)</span></a>
   <a href="/fr/livres/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Couverture de Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, en accès libre (2025)</span></a>
   <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Financé par l’Union européenne – Conseil européen de la recherche" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>Projet ERC Advanced Grant</span></a>
 </div>
