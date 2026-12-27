@@ -2,7 +2,7 @@
 # Les pages Propp, Links et UCAI restent en ligne, sans entrée dans le menu.
 
 main:
-  - title: "Research"
+  - title: "Projects"
     url: /projects/
 
   - title: "CANON (ERC)"
@@ -24,8 +24,8 @@ main:
     url: /medias/
 
 main_fr:
-  - title: "Recherche"
-    url: /fr/recherche/
+  - title: "Projets"
+    url: /fr/projets/
 
   - title: "CANON (ERC)"
     url: https://tpoibeau.github.io/canon/

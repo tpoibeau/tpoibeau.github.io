@@ -8,7 +8,7 @@ redirect_from:
 alt_url: /fr/
 ---
 
-I am a Research Director at CNRS, working at [LATTICE](https://www.lattice.cnrs.fr/) (Languages, Texts, Computational Processing, and Cognition). I hold a [PRAIRIE-PSAI Fellowship](https://prairie-institute.fr/chairs/poibeau-thierry/) (Paris Artificial Intelligence Research Institute--Paris School of Artificial Intelligence), focusing on Natural Language Processing, Digital Humanities and the Impact of AI on Society.
+I am a Research Director at CNRS, working at [LATTICE](https://www.lattice.cnrs.fr/) (Languages, Texts, Computational Processing, and Cognition). I hold a [PRAIRIE-PSAI Fellowship](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/) (Paris Artificial Intelligence Research Institute--Paris School of Artificial Intelligence), focusing on Natural Language Processing, Digital Humanities and the Impact of AI on Society.
 
 **News:** I am the principal investigator of [CANON](https://tpoibeau.github.io/canon/) (Computational Analysis of Narratives and the Organization of Novels), an ERC Advanced Grant project hosted by the CNRS at Lattice, which brings narratology and natural language processing together to study large collections of French and Russian novels. My latest book, [*Understanding Conversational AI*](/books/), was published in open access by Ubiquity Press in December 2025; its French edition, [*Les Mots sans les choses*](/books/#les-mots-sans-les-choses), with a new afterword, appeared in 2026 at Éditions Rue d’Ulm.
 

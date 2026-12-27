@@ -6,7 +6,7 @@ alt_url: /
 author_profile: true
 ---
 
-Je suis directeur de recherche au CNRS, au laboratoire [Lattice](https://www.lattice.cnrs.fr/) (Langues, Textes, Traitements informatiques, Cognition). Je suis titulaire d’une [chaire PRAIRIE-PSAI](https://prairie-institute.fr/chairs/poibeau-thierry/) (Paris Artificial Intelligence Research Institute – Paris School of Artificial Intelligence), consacrée au traitement automatique des langues, aux humanités numériques et à l’impact de l’IA sur la société.
+Je suis directeur de recherche au CNRS, au laboratoire [Lattice](https://www.lattice.cnrs.fr/) (Langues, Textes, Traitements informatiques, Cognition). Je suis titulaire d’une [chaire PRAIRIE-PSAI](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/) (Paris Artificial Intelligence Research Institute – Paris School of Artificial Intelligence), consacrée au traitement automatique des langues, aux humanités numériques et à l’impact de l’IA sur la société.
 
 **Actualités :** je dirige [CANON](https://tpoibeau.github.io/canon/) (Computational Analysis of Narratives and the Organization of Novels), un projet ERC Advanced Grant hébergé par le CNRS au Lattice, qui associe narratologie et traitement automatique des langues pour étudier de grandes collections de romans français et russes. Mon dernier livre, [*Les Mots sans les choses*](/fr/livres/#les-mots-sans-les-choses), est paru en 2026 aux Éditions Rue d’Ulm : il s’agit de la version française, augmentée d’une postface inédite, de [*Understanding Conversational AI*](/fr/livres/#understanding-conversational-ai) (Ubiquity Press, 2025, en accès libre).
 
