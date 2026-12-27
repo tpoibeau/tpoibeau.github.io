@@ -1,8 +1,8 @@
 # Menus du site, un par langue (le menu affiché dépend du « lang » de la page).
-# Les pages Propp, Links, Medias et UCAI restent en ligne, sans entrée dans le menu.
+# Les pages Propp, Links et UCAI restent en ligne, sans entrée dans le menu.
 
 main:
-  - title: "Research"
+  - title: "Projects"
     url: /projects/
 
   - title: "CANON (ERC)"
@@ -20,9 +20,12 @@ main:
   - title: "Teaching"
     url: /teaching/
 
+  - title: "Media & blog"
+    url: /medias/
+
 main_fr:
-  - title: "Recherche"
-    url: /fr/recherche/
+  - title: "Projets"
+    url: /fr/projets/
 
   - title: "CANON (ERC)"
     url: https://tpoibeau.github.io/canon/
@@ -38,3 +41,6 @@ main_fr:
 
   - title: "Enseignement"
     url: /fr/enseignement/
+
+  - title: "Médias & blog"
+    url: /fr/medias/

@@ -7,18 +7,19 @@ alt_url: /team/
 author_profile: true
 ---
 
-*Les sujets de thèse et les parcours sont indiqués en anglais.*
+*Les sujets de thèse sont indiqués dans leur langue d’origine ; les parcours, en anglais.*
 
 
 **Membres actuels**
 
 
 Doctorants
-- [Jean Barré](https://www.lattice.cnrs.fr/membres/doctorants/jean-barre/) (Characterizing literary genres with computational methods, co-supervised with T. Conrad, ENS-PSL)
+- [Denise Atzori](https://www.lattice.cnrs.fr/membres/denise-atzori/) (Analyse automatique de littérature jeunesse en trois langues (français, anglais, italien), depuis 2026)
 - [Jeanne Bollée](https://theses.fr/s395823) (Why Study Mental States? A Study of the Cultural Evolution of Interest in Interior Life through Fiction, co-supervised with M. Singh, UC Davis)
 - [Antoine Bourgois](https://sites.google.com/view/antoinebourgois/%C3%A0-propos) (Computational narratology: characterizing characters in French fiction)
 - [Pedro Cabrera Ramirez](https://theses.fr/s396211) (Modelling individual and collective poetics in Fin-de-Siècle literary journals, co-supervised with J. Schuh, U. Nanterre)
 - [Noé Durandard](https://www.lattice.cnrs.fr/membres/doctorants/noe-durandard/) (Personalization of conversational models, co-supervised with S. Hengelich/S. Dawan, TU Munich)
+- [Maria Kirbasova](https://www.lattice.cnrs.fr/membres/maria-kirbasova/) (Phénomènes de transferts entre littérature française et russe au 19e siècle, depuis 2026)
 - [Carlos Rosas](https://theses.fr/s419177) (Bias and social information in LLMs, Cifre PhD with Pleias, co-supervised with B. Benbouzid)
 
 
@@ -26,9 +27,6 @@ Postdoctorants
 - [Mingmeng Geng](http://www.mingmenggeng.com/), NLP (influence of LLMs on writing)
 - [Antoine Mazières](https://scholar.google.fr/citations?user=0_6cVLkAAAAJ&hl=fr), big data, computational social science
 
-Ingénieurs et stagiaires
-- Maria Kirbasova (on Propp-ru)
-- Marjolaine Ray (on the Medialex Project)
 
 Collaborateurs extérieurs
 - Kirill Maslinsky (Inalco), on Propp-ru
@@ -37,6 +35,7 @@ Collaborateurs extérieurs
 **Anciens membres**
 
 Anciens doctorants
+- [Jean Barré](https://www.lattice.cnrs.fr/membres/doctorants/jean-barre/) (2022-2026, co-supervised with T. Conrad, ENS-PSL): Characterizing literary genres with computational methods
 - [Armin Pournaki](https://pournaki.com/) (2022-2025, Ecole normale supérieure & U. Leipzig, co-supervised with J. Jost): computational social sciences
 - [Salomé Do](https://sally14.github.io/) (2019-2024, Ecole normale supérieure & Sciences Po Paris, co-supervised with J.-P. Cointet, médialab Sciences Po): Computational methods for news framing analysis. 
 - [Karim Lasri](https://www.linkedin.com/in/karim-lasri/?originalSubdomain=fr) (2019-2023, Ecole normale supérieure & Univ. Pisa, co-supervised with A. Lenci) : Linguistic Generalization in Transformer-Based Neural Language Models (Karim now works as a research fellow for the World Bank). 
@@ -55,3 +54,5 @@ Anciens doctorants
 - [Aurélien Bossard](https://www.aurelienbossard.fr/) (2006-2010, Université Paris 13): Automatic summarization (Aurélien is now an associate professor at Université Paris 8)
 - [Amanda Bouffier](https://www.linkedin.com/in/amanda-bouffier-phd-b8056a16/?originalSubdomain=fr) (2004–2008, Université Paris 13; national PhD grant): Discursive analysis of medical texts (Amanda now works as an artist, and occasionally an independent consultant in text mining)
 
+Anciens ingénieurs
+- Marjolaine Ray (ingénieure sur le projet Médialex, jusqu’en 2025)

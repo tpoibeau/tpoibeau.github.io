@@ -8,7 +8,7 @@ redirect_from:
 alt_url: /fr/
 ---
 
-I am a Research Director at CNRS, working at [LATTICE](https://www.lattice.cnrs.fr/) (Languages, Texts, Computational Processing, and Cognition). I hold a [PRAIRIE-PSAI Fellowship](https://prairie-institute.fr/chairs/poibeau-thierry/) (Paris Artificial Intelligence Research Institute--Paris School of Artificial Intelligence), focusing on Natural Language Processing, Digital Humanities and the Impact of AI on Society.
+I am a Research Director at CNRS, working at [LATTICE](https://www.lattice.cnrs.fr/) (Languages, Texts, Computational Processing, and Cognition). I hold a [PRAIRIE-PSAI Fellowship](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/) (Paris Artificial Intelligence Research Institute--Paris School of Artificial Intelligence), focusing on Natural Language Processing, Digital Humanities and the Impact of AI on Society.
 
 **News:** I am the principal investigator of [CANON](https://tpoibeau.github.io/canon/) (Computational Analysis of Narratives and the Organization of Novels), an ERC Advanced Grant project hosted by the CNRS at Lattice, which brings narratology and natural language processing together to study large collections of French and Russian novels. My latest book, [*Understanding Conversational AI*](/books/), was published in open access by Ubiquity Press in December 2025; its French edition, [*Les Mots sans les choses*](/books/#les-mots-sans-les-choses), with a new afterword, appeared in 2026 at Éditions Rue d’Ulm.
 
@@ -28,3 +28,7 @@ My research focuses mainly on French and English, but I am also interested in Ru
   <a href="/books/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Cover of Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, open access (2025)</span></a>
   <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Funded by the European Union – European Research Council" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
 </div>
+
+## Blog and media
+
+I write about recent developments in language technologies and AI on my blog **[Hors-texte](https://horstexte.hypotheses.org/)** (in French and English), and regularly take part in public debates: podcasts, videos and articles for The Conversation. Latest post: [*Is it wrong to write a novel with AI?*](https://horstexte.hypotheses.org/577) (November 2026). [All media appearances →](/medias/)

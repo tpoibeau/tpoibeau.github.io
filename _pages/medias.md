@@ -1,10 +1,15 @@
 ---
 layout: archive
-title: "Media"
+title: "Media & blog"
 permalink: /medias/
 author_profile: true
 alt_url: /fr/medias/
 ---
+
+**Blog: [Hors-texte](https://horstexte.hypotheses.org/)**  
+My research blog on the Hypothèses platform, about recent developments in natural language processing and AI, with posts in French and in English. Recent posts:
+- [Écrire un roman avec l’IA, est-ce mal ?](https://horstexte.hypotheses.org/546) / [Is it wrong to write a novel with AI?](https://horstexte.hypotheses.org/577) (November 2026)
+- [Comment ChatGPT est devenu bon en maths, et ce que cela change pour les chercheurs](https://horstexte.hypotheses.org/443) / [How ChatGPT became good at maths, and what it means for researchers](https://horstexte.hypotheses.org/452) (September 2026)
 
 **In English** 
 <Ul>

@@ -14,4 +14,4 @@ A complete list of my academic publications (journal and conference papers, etc.
 
 ## Talks and media
 
-I regularly take part in public debates on artificial intelligence, language technologies and their impact on society: podcasts, videos and articles for [The Conversation](https://theconversation.com/profiles/thierry-poibeau-1048337/articles). The full list is on the [Media](/medias/) page.
+I regularly take part in public debates on artificial intelligence, language technologies and their impact on society: podcasts, videos and articles for [The Conversation](https://theconversation.com/profiles/thierry-poibeau-1048337/articles). I also keep a research blog, [Hors-texte](https://horstexte.hypotheses.org/). The full list is on the [Media & blog](/medias/) page.

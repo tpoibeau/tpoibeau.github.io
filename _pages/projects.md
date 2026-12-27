@@ -1,9 +1,9 @@
 ---
 layout: archive
-title: "Research"
+title: "Projects"
 permalink: /projects/
 author_profile: true
-alt_url: /fr/recherche/
+alt_url: /fr/projets/
 ---
 
 **Current projects**  
@@ -11,6 +11,10 @@ alt_url: /fr/recherche/
 **ERC Advanced Grant [CANON](https://tpoibeau.github.io/canon/)** (Computational Analysis of Narratives and the Organization of Novels; 60 months, funded by the European Research Council, grant agreement no. 101265457)  
 **Host:** CNRS, Lattice  
 **Abstract:** CANON develops natural language processing methods grounded in narratology to study very large collections of novels, combining distant and close reading. The project starts with French fiction (about 15,000 novels from Gallica and the Chapitres corpus) and then turns to Russian literature, to trace how French novels, and in particular women writers, shaped the modern Russian novel. It also re-assesses what large language models really understand of literary texts.  
+
+**[PRAIRIE-PSAI](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/)** (Paris Artificial Intelligence Research Institute – Paris School of Artificial Intelligence; PRAIRIE 2019–2023, then PRAIRIE-PSAI 2024–2029, ongoing)  
+**Role:** PRAIRIE then PRAIRIE-PSAI chair holder  
+**Abstract:** Within this Paris AI institute, my programme develops natural language processing techniques for low-resource languages, largely left aside by the machine learning boom, and applies AI to literature and the social sciences to study culture and creativity.  
 
 **The [Propp](/propp/) project** (Pattern Recognition and Ontologies for Prose Processing)  
 **Abstract:** Propp is an open-source Python framework for the analysis of narrative texts, with a focus on long-form literary fiction: characters, coreference and narrative structure at corpus scale. It is one of the foundations of the CANON project. [Project website](https://lattice-8094.github.io/propp/).  

@@ -1,7 +1,9 @@
 ---
 layout: archive
-title: "Recherche"
-permalink: /fr/recherche/
+title: "Projets"
+permalink: /fr/projets/
+redirect_from:
+  - /fr/recherche/
 lang: fr
 alt_url: /projects/
 author_profile: true
@@ -12,6 +14,10 @@ author_profile: true
 **ERC Advanced Grant [CANON](https://tpoibeau.github.io/canon/)** (Computational Analysis of Narratives and the Organization of Novels ; 60 mois, financé par le Conseil européen de la recherche, convention n° 101265457)  
 **Hébergement :** CNRS, Lattice  
 **Résumé :** CANON développe des méthodes de traitement automatique des langues fondées sur la narratologie pour étudier de très grandes collections de romans, en conciliant lecture distante et lecture rapprochée. Le projet porte d’abord sur le roman français (environ 15 000 romans issus de Gallica et le corpus Chapitres), puis sur la littérature russe, afin de retracer la manière dont les romans français, et en particulier ceux écrits par des femmes, ont contribué à façonner le roman russe moderne. Il réévalue aussi ce que les grands modèles de langue comprennent réellement des textes littéraires.
+
+**[PRAIRIE-PSAI](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/)** (Paris Artificial Intelligence Research Institute – Paris School of Artificial Intelligence ; PRAIRIE de 2019 à 2023, puis PRAIRIE-PSAI de 2024 à 2029, en cours)  
+**Rôle :** titulaire d’une chaire PRAIRIE, puis PRAIRIE-PSAI  
+**Résumé :** Au sein de cet institut parisien d’intelligence artificielle, mon programme développe des techniques de traitement automatique des langues pour les langues peu dotées, largement laissées de côté par l’essor de l’apprentissage automatique, et applique l’IA à la littérature et aux sciences sociales pour étudier la culture et la créativité.
 
 **Le projet [Propp](/propp/)** (Pattern Recognition and Ontologies for Prose Processing)  
 **Résumé :** Propp est une bibliothèque Python libre pour l’analyse des textes narratifs, en particulier des longues fictions : personnages, coréférence et structure narrative à l’échelle de corpus entiers. C’est l’un des socles du projet CANON. [Site du projet](https://lattice-8094.github.io/propp/) (en anglais).
