@@ -24,7 +24,7 @@ My research focuses mainly on French and English, but I am also interested in Ru
 ## Latest
 
 <div class="latest">
-  <a href="/books/#les-mots-sans-les-choses"><div class="cover-text"><b>Les Mots sans les choses</b><br><br>Éditions Rue d’Ulm</div><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
+  <a href="/books/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Cover of Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
   <a href="/books/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Cover of Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, open access (2025)</span></a>
   <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Funded by the European Union – European Research Council" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
 </div>
