@@ -25,7 +25,6 @@ Doctorants
 
 Postdoctorants
 - [Mingmeng Geng](http://www.mingmenggeng.com/), NLP (influence of LLMs on writing)
-- [Antoine Mazières](https://scholar.google.fr/citations?user=0_6cVLkAAAAJ&hl=fr), big data, computational social science
 
 
 Collaborateurs extérieurs
@@ -53,6 +52,9 @@ Anciens doctorants
 - [Cédric Messiant](https://www.linkedin.com/in/cedricmessiant/?originalSubdomain=fr) (2006-2010, Université Paris 13) : Automatic lexical acquisition from large corpora (Cédric now works as a research engineer at CybelAngel, an IT company in Lille, France)
 - [Aurélien Bossard](https://www.aurelienbossard.fr/) (2006-2010, Université Paris 13): Automatic summarization (Aurélien is now an associate professor at Université Paris 8)
 - [Amanda Bouffier](https://www.linkedin.com/in/amanda-bouffier-phd-b8056a16/?originalSubdomain=fr) (2004–2008, Université Paris 13; national PhD grant): Discursive analysis of medical texts (Amanda now works as an artist, and occasionally an independent consultant in text mining)
+
+Anciens postdoctorants
+- [Antoine Mazières](https://scholar.google.fr/citations?user=0_6cVLkAAAAJ&hl=fr), big data, computational social science (aujourd’hui ingénieur de recherche au CNRS, Université Paris Dauphine-PSL)
 
 Anciens ingénieurs
 - Marjolaine Ray (ingénieure sur le projet Médialex, jusqu’en 2025)

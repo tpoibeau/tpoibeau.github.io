@@ -38,6 +38,12 @@
       {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
+      {% if author.cv %}
+        <li><a href="{{ base_path }}{{ author.cv }}"><i class="fas fa-fw fa-file-alt icon-pad-right" aria-hidden="true"></i>CV</a></li>
+      {% endif %}
+      {% if author.hal %}
+        <li><a href="{{ author.hal }}"><i class="ai ai-hal ai-fw icon-pad-right" aria-hidden="true"></i>HAL</a></li>
+      {% endif %}
       {% if author.academia %}
         <li><a href="{{ author.academia }}"><i class="ai ai-academia ai-fw icon-pad-right" aria-hidden="true"></i>Academia</a></li>
       {% endif %}
