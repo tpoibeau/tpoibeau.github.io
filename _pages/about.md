@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About Me"
+title: "About me"
 author_profile: true
 redirect_from: 
   - /about/
@@ -8,11 +8,19 @@ redirect_from:
 alt_url: /fr/
 ---
 
-I am a Research Director at CNRS, working at [LATTICE](https://www.lattice.cnrs.fr/) (Languages, Texts, Computational Processing, and Cognition). I hold a [PRAIRIE-PSAI Fellowship](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/) (Paris Artificial Intelligence Research Institute--Paris School of Artificial Intelligence), focusing on Natural Language Processing, Digital Humanities and the Impact of AI on Society.
+I am a Research Director at CNRS, at the [Lattice](https://www.lattice.cnrs.fr/) laboratory (Languages, Texts, Computational Processing, and Cognition; CNRS, ENS-PSL, Université Sorbonne Nouvelle), and hold a [PRAIRIE-PSAI chair](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/). I work on natural language processing, computational humanities and the impact of AI on society.
 
-**News:** I am the principal investigator of [CANON](https://tpoibeau.github.io/canon/) (Computational Analysis of Narratives and the Organization of Novels), an ERC Advanced Grant project hosted by the CNRS at Lattice, which brings narratology and natural language processing together to study large collections of French and Russian novels. My latest book, [*Understanding Conversational AI*](/books/), was published in open access by Ubiquity Press in December 2025; its French edition, [*Les Mots sans les choses*](/books/#les-mots-sans-les-choses), with a new afterword, appeared in 2026 at Éditions Rue d’Ulm.
+<div class="latest">
+  <a href="/books/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Cover of Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
+  <a href="/books/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Cover of Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, open access (2025)</span></a>
+  <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Funded by the European Union – European Research Council" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
+</div>
 
-I also serve as an Affiliated Lecturer in [Theoretical and Applied Linguistics](https://www.mmll.cam.ac.uk/dtal) ([Language Technology Lab](https://ltl.mmll.cam.ac.uk/)) at the University of Cambridge and am a member of [Cambridge Digital Humanities](https://www.cdh.cam.ac.uk/about/people/thierry-poibeau/). 
+**News**
+- I am the principal investigator of the ERC Advanced Grant project [CANON](https://tpoibeau.github.io/canon/), on narratology and NLP for large collections of French and Russian novels.
+- *[Les Mots sans les choses](/books/#les-mots-sans-les-choses)* (Éditions Rue d’Ulm, 2026), the French edition of *[Understanding Conversational AI](/books/#understanding-conversational-ai)* (Ubiquity Press, 2025, open access), with a new afterword.
+
+## Research
 
 My research spans three interconnected domains:
 -	**Natural Language Processing (NLP):** investigating how large language models encode linguistic knowledge as well as subjective or opinionated information; earlier work includes multilingualism (esp. Finnic languages, Russian and code-switching), named entity recognition, text zoning, information extraction, and the cognitive aspects of NLP.
@@ -21,13 +29,9 @@ My research spans three interconnected domains:
 
 My research focuses mainly on French and English, but I am also interested in Russian (one of the target languages for Propp) and in Finnish.
 
-## Latest
+## Short bio
 
-<div class="latest">
-  <a href="/books/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Cover of Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
-  <a href="/books/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Cover of Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, open access (2025)</span></a>
-  <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Funded by the European Union – European Research Council" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
-</div>
+I headed the Lattice laboratory from 2012 to 2018 and was its deputy director from 2019 to 2024. I have held a PRAIRIE, then PRAIRIE-PSAI, chair since 2019, and have been an Affiliated Lecturer at the University of Cambridge ([Department of Theoretical and Applied Linguistics](https://www.mmll.cam.ac.uk/dtal), [Language Technology Lab](https://ltl.mmll.cam.ac.uk/)) since 2009; I am also a member of [Cambridge Digital Humanities](https://www.cdh.cam.ac.uk/about/people/thierry-poibeau/). I was a Rutherford Fellow at the Alan Turing Institute (2018–2019) and a Sophie Germain fellow between PSL and Cambridge (2024–2025). I co-direct the PSL Master in Artificial Intelligence & Society. Before joining the CNRS, I was a research engineer at Thales Research & Technology. [Full CV (PDF)](/files/cv-poibeau-2p.pdf)
 
 ## Blog and media
 
