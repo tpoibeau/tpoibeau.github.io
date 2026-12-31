@@ -31,4 +31,4 @@ My research focuses mainly on French and English, but I am also interested in Ru
 
 ## Blog and media
 
-I write about recent developments in language technologies and AI on my blog **[Hors-texte](https://horstexte.hypotheses.org/)** (in French and English), and regularly take part in public debates: podcasts, videos and articles for The Conversation. Latest post: [*Is it wrong to write a novel with AI?*](https://horstexte.hypotheses.org/577) (November 2026). [All media appearances →](/medias/)
+I write about recent developments in language technologies and AI on my blog **[Hors-texte](https://horstexte.hypotheses.org/)** (in French and English), and regularly take part in public debates: podcasts, videos and articles for The Conversation. Latest post: [*How to Talk About AI (2)*](https://horstexte.hypotheses.org/605) (December 2026; [French version](https://horstexte.hypotheses.org/598)). [All media appearances →](/medias/)
