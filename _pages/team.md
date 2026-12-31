@@ -21,6 +21,7 @@ PhD students
 
 Post-docs
 - [Mingmeng Geng](http://www.mingmenggeng.com/), NLP (influence of LLMs on writing)
+- Kirill Milintsevich, NLP for literature (coreference, character speech in novels), ERC project [CANON](https://tpoibeau.github.io/canon/)
 
 
 External collaborators
