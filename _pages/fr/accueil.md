@@ -29,4 +29,4 @@ Je travaille surtout sur le français et l’anglais, mais aussi sur le russe (l
 
 ## Blog et médias
 
-J’écris sur les développements récents des technologies du langage et de l’IA sur mon blog **[Hors-texte](https://horstexte.hypotheses.org/)** (en français et en anglais), et je participe régulièrement au débat public : podcasts, vidéos, articles pour The Conversation. Dernier billet : [*Écrire un roman avec l’IA, est-ce mal ?*](https://horstexte.hypotheses.org/546) (novembre 2026). [Toutes les interventions →](/fr/medias/)
+J’écris sur les développements récents des technologies du langage et de l’IA sur mon blog **[Hors-texte](https://horstexte.hypotheses.org/)** (en français et en anglais), et je participe régulièrement au débat public : podcasts, vidéos, articles pour The Conversation. Dernier billet : [*Comment parler de l’IA (2)*](https://horstexte.hypotheses.org/598) (décembre 2026 ; [version anglaise](https://horstexte.hypotheses.org/605)). [Toutes les interventions →](/fr/medias/)
