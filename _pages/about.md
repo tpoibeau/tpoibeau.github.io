@@ -13,7 +13,7 @@ I am a Research Director at CNRS, at the [Lattice](https://www.lattice.cnrs.fr/)
 <div class="latest">
   <a href="/books/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Cover of Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
   <a href="/books/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Cover of Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, open access (2025)</span></a>
-  <a href="https://tpoibeau.github.io/canon/"><img src="/images/erc-eu-logo.png" alt="Funded by the European Union – European Research Council" style="height:auto;max-width:100%;margin:40px auto 46px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
+  <a href="https://tpoibeau.github.io/canon/"><img class="canon-wordmark" src="/images/canon-wordmark.png" alt="CANON, ERC Advanced Grant project" style="height:auto;max-width:100%;margin:52px auto 58px;"><span class="cap"><b>CANON</b>ERC Advanced Grant project</span></a>
 </div>
 
 **News**

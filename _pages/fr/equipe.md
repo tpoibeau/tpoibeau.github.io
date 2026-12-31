@@ -25,6 +25,7 @@ Doctorants
 
 Postdoctorants
 - [Mingmeng Geng](http://www.mingmenggeng.com/), NLP (influence of LLMs on writing)
+- Kirill Milintsevich, TAL pour la littérature (coréférence, prise de parole des personnages dans les romans), projet ERC [CANON](https://tpoibeau.github.io/canon/)
 
 
 Collaborateurs extérieurs
