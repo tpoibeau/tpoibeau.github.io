@@ -8,7 +8,7 @@ redirect_from:
 alt_url: /fr/
 ---
 
-I am a Research Director at CNRS, at the [Lattice](https://www.lattice.cnrs.fr/) laboratory (Languages, Texts, Computational Processing, and Cognition; CNRS, ENS-PSL, Université Sorbonne Nouvelle), and hold a [PRAIRIE-PSAI chair](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/). I work on natural language processing, computational humanities and the impact of AI on society.
+I am a Research Director at CNRS, at the [Lattice](https://www.lattice.cnrs.fr/) laboratory (Languages, Texts, Computational Processing, and Cognition; CNRS, ENS-PSL, Université Sorbonne Nouvelle), which I headed from 2012 to 2018 and of which I was deputy director from 2019 to 2024. I have held a PRAIRIE, then [PRAIRIE-PSAI, chair](https://www.prairie-psai.fr/research-and-innovation/community/poibeau-thierry/) since 2019, and have been an Affiliated Lecturer at the University of Cambridge ([Department of Theoretical and Applied Linguistics](https://www.mmll.cam.ac.uk/dtal), [Language Technology Lab](https://ltl.mmll.cam.ac.uk/)) since 2009; I am also a member of [Cambridge Digital Humanities](https://www.cdh.cam.ac.uk/about/people/thierry-poibeau/). I work on natural language processing, computational humanities and the impact of AI on society. [Full CV (PDF)](/files/cv-poibeau-2p.pdf)
 
 <div class="latest">
   <a href="/books/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Cover of Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>French edition, with a new afterword (2026)</span></a>
@@ -28,10 +28,6 @@ My research spans three interconnected domains:
 -	**AI and Society:** examining the impact of large language models on society, including their biases, the effects of translation technologies on the translation industry, and the broader consequences of AI on work.
 
 My research focuses mainly on French and English, but I am also interested in Russian (one of the target languages for Propp) and in Finnish.
-
-## Short bio
-
-I headed the Lattice laboratory from 2012 to 2018 and was its deputy director from 2019 to 2024. I have held a PRAIRIE, then PRAIRIE-PSAI, chair since 2019, and have been an Affiliated Lecturer at the University of Cambridge ([Department of Theoretical and Applied Linguistics](https://www.mmll.cam.ac.uk/dtal), [Language Technology Lab](https://ltl.mmll.cam.ac.uk/)) since 2009; I am also a member of [Cambridge Digital Humanities](https://www.cdh.cam.ac.uk/about/people/thierry-poibeau/). I was a Rutherford Fellow at the Alan Turing Institute (2018–2019) and a Sophie Germain fellow between PSL and Cambridge (2024–2025). I co-direct the PSL Master in Artificial Intelligence & Society. Before joining the CNRS, I was a research engineer at Thales Research & Technology. [Full CV (PDF)](/files/cv-poibeau-2p.pdf)
 
 ## Blog and media
 
