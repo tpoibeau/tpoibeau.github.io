@@ -79,4 +79,7 @@ html[data-theme="dark"] .latest img.canon-wordmark { filter: invert(1) hue-rotat
 .book details ol, .book details ul { margin-top: .5em; font-size: .92em; }
 .book.small { grid-template-columns: 100px 1fr; margin: .8em 0 1.6em; }
 .book.small > img { width: 100px; }
+.book .cover-text { width: 100px; height: 150px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; padding: .6em .5em; background: #f2ede4; border: 1px solid #d8d0c2; box-shadow: 0 1px 6px rgba(0,0,0,.18); font-family: Georgia, "Times New Roman", serif; font-size: .68em; line-height: 1.25; text-align: center; color: #333; }
+.book .cover-text b { font-size: 1.1em; }
+html[data-theme="dark"] .book .cover-text { background: #3a3631; border-color: #57514a; color: #e8e2d8; }
 @media (max-width: 600px) { .book, .book.small { grid-template-columns: 1fr; } }

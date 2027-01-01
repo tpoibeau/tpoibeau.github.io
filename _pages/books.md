@@ -85,7 +85,14 @@ A critical and interdisciplinary exploration of large language models: what they
 <div class="book small">
 <img src="/images/mt-mitpress.png" alt="Cover of Machine Translation (MIT Press)">
 <div markdown="1">
-**[*Machine Translation*](https://mitpress.mit.edu/9780262534215/machine-translation/)**, MIT Press (Essential Knowledge series), translated into Chinese, Japanese, Korean and French. The French edition, [*Babel 2.0*](https://www.odilejacob.fr/catalogue/sciences/informatique/babel-20_9782738148490.php), appeared at Odile Jacob in 2019.
+**[*Machine Translation*](https://mitpress.mit.edu/9780262534215/machine-translation/)**, MIT Press (Essential Knowledge series), translated into Chinese, Japanese, Korean and French (*Babel 2.0*, below).
+</div>
+</div>
+
+<div class="book small">
+<img src="/images/babel-2-0.jpg" alt="Cover of Babel 2.0 (Odile Jacob)">
+<div markdown="1">
+**[*Babel 2.0. Où va la traduction automatique ?*](https://www.odilejacob.fr/catalogue/sciences/mathematiques/babel-20_9782738148490.php)**, Odile Jacob, 2019: the French edition of *Machine Translation*.
 </div>
 </div>
 
@@ -100,5 +107,12 @@ A critical and interdisciplinary exploration of large language models: what they
 <img src="/images/IE-springer.png" alt="Cover of the book on information extraction">
 <div markdown="1">
 **[*Multi-source, Multilingual Information Extraction and Summarization*](https://link.springer.com/book/10.1007/978-3-642-28569-1)**, Springer.
+</div>
+</div>
+
+<div class="book small">
+<div class="cover-text"><b>Extraction automatique d’information</b><span>Thierry Poibeau</span><span>Hermès / Lavoisier</span></div>
+<div markdown="1">
+***Extraction automatique d’information : du texte brut au web sémantique***, Hermès Science / Lavoisier, 2003 (in French), with prefaces by Adeline Nazarenko and Célestin Sedogbo.
 </div>
 </div>

@@ -70,9 +70,9 @@ L’édition originale, en anglais : une exploration critique et interdisciplina
 ## Livres précédents
 
 <div class="book small">
-<img src="/images/mt-mitpress.png" alt="Couverture de Machine Translation (MIT Press)">
+<img src="/images/babel-2-0.jpg" alt="Couverture de Babel 2.0 (Odile Jacob)">
 <div markdown="1">
-**[*Babel 2.0. Où va la traduction automatique ?*](https://www.odilejacob.fr/catalogue/sciences/informatique/babel-20_9782738148490.php)**, Odile Jacob, 2019 : version française de [*Machine Translation*](https://mitpress.mit.edu/9780262534215/machine-translation/) (MIT Press, collection Essential Knowledge), également traduit en chinois, en japonais et en coréen.
+**[*Babel 2.0. Où va la traduction automatique ?*](https://www.odilejacob.fr/catalogue/sciences/mathematiques/babel-20_9782738148490.php)**, Odile Jacob, 2019 : version française de [*Machine Translation*](https://mitpress.mit.edu/9780262534215/machine-translation/) (MIT Press, collection Essential Knowledge), également traduit en chinois, en japonais et en coréen.
 </div>
 </div>
 
@@ -87,5 +87,12 @@ L’édition originale, en anglais : une exploration critique et interdisciplina
 <img src="/images/IE-springer.png" alt="Couverture du livre sur l’extraction d’information">
 <div markdown="1">
 **[*Multi-source, Multilingual Information Extraction and Summarization*](https://link.springer.com/book/10.1007/978-3-642-28569-1)**, Springer.
+</div>
+</div>
+
+<div class="book small">
+<div class="cover-text"><b>Extraction automatique d’information</b><span>Thierry Poibeau</span><span>Hermès / Lavoisier</span></div>
+<div markdown="1">
+***Extraction automatique d’information : du texte brut au web sémantique***, Hermès Science / Lavoisier, 2003, préfaces d’Adeline Nazarenko et de Célestin Sedogbo.
 </div>
 </div>
