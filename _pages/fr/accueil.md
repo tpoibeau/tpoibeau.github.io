@@ -11,7 +11,7 @@ Je suis directeur de recherche au CNRS, au laboratoire [Lattice](https://www.lat
 <div class="latest">
   <a href="/fr/livres/#les-mots-sans-les-choses"><img src="/images/les-mots-sans-les-choses.jpg" alt="Couverture de Les Mots sans les choses"><span class="cap"><b>Les Mots sans les choses</b>Édition française, avec une postface inédite (2026)</span></a>
   <a href="/fr/livres/#understanding-conversational-ai"><img src="/images/1767969373025.jpeg" alt="Couverture de Understanding Conversational AI"><span class="cap"><b>Understanding Conversational AI</b>Ubiquity Press, en accès libre (2025)</span></a>
-  <a href="https://tpoibeau.github.io/canon/"><img class="canon-wordmark" src="/images/canon-wordmark.png" alt="CANON, projet ERC Advanced Grant" style="height:auto;max-width:100%;margin:52px auto 58px;"><span class="cap"><b>CANON</b>Projet ERC Advanced Grant</span></a>
+  <a href="https://tpoibeau.github.io/canon/"><span class="canon-lockup"><img class="canon-wordmark" src="/images/canon-wordmark.png" alt="CANON" style="height:auto;max-width:100%;margin:0 auto .35em;"><span class="canon-sub">Computational Analysis of Narratives and the Organization of Novels</span></span><span class="cap"><b>CANON</b>Projet ERC Advanced Grant</span></a>
 </div>
 
 **Actualités**
