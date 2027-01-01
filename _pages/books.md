@@ -111,6 +111,13 @@ A critical and interdisciplinary exploration of large language models: what they
 </div>
 
 <div class="book small">
+<img src="/images/traitement-contenu-textuel.jpg" alt="Cover of Traitement automatique du contenu textuel">
+<div markdown="1">
+**[*Traitement automatique du contenu textuel*](https://www.eyrolles.com/Sciences/Livre/traitement-automatique-du-contenu-textuel-9782746231917/)**, Hermès / Lavoisier, 2011 (in French).
+</div>
+</div>
+
+<div class="book small">
 <div class="cover-text"><b>Extraction automatique d’information</b><span>Thierry Poibeau</span><span>Hermès / Lavoisier</span></div>
 <div markdown="1">
 ***Extraction automatique d’information : du texte brut au web sémantique***, Hermès Science / Lavoisier, 2003 (in French), with prefaces by Adeline Nazarenko and Célestin Sedogbo.

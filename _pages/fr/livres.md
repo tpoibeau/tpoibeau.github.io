@@ -91,6 +91,13 @@ L’édition originale, en anglais : une exploration critique et interdisciplina
 </div>
 
 <div class="book small">
+<img src="/images/traitement-contenu-textuel.jpg" alt="Couverture de Traitement automatique du contenu textuel">
+<div markdown="1">
+**[*Traitement automatique du contenu textuel*](https://www.eyrolles.com/Sciences/Livre/traitement-automatique-du-contenu-textuel-9782746231917/)**, Hermès / Lavoisier, 2011.
+</div>
+</div>
+
+<div class="book small">
 <div class="cover-text"><b>Extraction automatique d’information</b><span>Thierry Poibeau</span><span>Hermès / Lavoisier</span></div>
 <div markdown="1">
 ***Extraction automatique d’information : du texte brut au web sémantique***, Hermès Science / Lavoisier, 2003, préfaces d’Adeline Nazarenko et de Célestin Sedogbo.
